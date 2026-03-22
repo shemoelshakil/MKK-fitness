@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -sL \"https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js\" -o gsap.min.js)",
+      "Bash(curl -sL \"https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js\" -o ScrollTrigger.min.js)",
+      "WebSearch",
+      "Bash(find '/d/Code Files/mkk-website/node_modules/fig-kiwi' -name *.ts -type f)",
+      "Bash(grep -A 5 \"declare module ''fig-kiwi/index''\" \"/d/Code Files/mkk-website/node_modules/fig-kiwi/dist/index.d.ts\")",
+      "Bash(grep -A 20 \"declare module ''fig-kiwi/index''\" \"/d/Code Files/mkk-website/node_modules/fig-kiwi/dist/index.d.ts\")"
+    ]
+  }
+}

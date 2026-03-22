@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MKK Private Fitness Coach | Premium Personal Training in Surrey</title>
+    <meta name="description" content="Concierge-level holistic fitness coaching for busy professionals in Elmbridge, Surrey. Private, discreet, results-driven personal training by Kiwi.">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <img src="assets/images/logo.png" alt="MKK Logo" class="loader-logo">
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <img src="assets/images/logo.png" alt="MKK Private Fitness Coach">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#method" class="nav-link">Method</a>
+                <a href="#results" class="nav-link">Results</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="#contact" class="nav-cta">Book a Session</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#method" class="mobile-link">Method</a>
+            <a href="#results" class="mobile-link">Results</a>
+            <a href="#testimonials" class="mobile-link">Testimonials</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#contact" class="mobile-cta">Book a Session</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                Private Fitness Coaching — Surrey
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line"><span class="hero-word">Elevate</span></span>
+                <span class="hero-line"><span class="hero-word">Strength<span class="text-orange">,</span></span></span>
+                <span class="hero-line"><span class="hero-word">Vitality <span class="text-orange">&</span></span></span>
+                <span class="hero-line"><span class="hero-word">Transformation<span class="text-orange">.</span></span></span>
+            </h1>
+            <p class="hero-sub">Concierge-level holistic fitness coaching for busy professionals. Private, discreet, results-driven.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Book Free Strategy Session</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-ghost">
+                    <span>Learn More</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="20">0</span><span class="text-orange">+</span>
+                    <span class="hero-stat-label">Years Experience</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="24">0</span><span class="text-orange">/7</span>
+                    <span class="hero-stat-label">Client Support</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="100">0</span><span class="text-orange">%</span>
+                    <span class="hero-stat-label">Personalised</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="hero-scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>Strength Training</span><span class="marquee-dot">●</span>
+            <span>Body Transformation</span><span class="marquee-dot">●</span>
+            <span>Weight Management</span><span class="marquee-dot">●</span>
+            <span>Mobility & Balance</span><span class="marquee-dot">●</span>
+            <span>Nutrition Guidance</span><span class="marquee-dot">●</span>
+            <span>Lifestyle Coaching</span><span class="marquee-dot">●</span>
+            <span>Functional Training</span><span class="marquee-dot">●</span>
+            <span>Youth & Senior Fitness</span><span class="marquee-dot">●</span>
+            <span>Strength Training</span><span class="marquee-dot">●</span>
+            <span>Body Transformation</span><span class="marquee-dot">●</span>
+            <span>Weight Management</span><span class="marquee-dot">●</span>
+            <span>Mobility & Balance</span><span class="marquee-dot">●</span>
+            <span>Nutrition Guidance</span><span class="marquee-dot">●</span>
+            <span>Lifestyle Coaching</span><span class="marquee-dot">●</span>
+            <span>Functional Training</span><span class="marquee-dot">●</span>
+            <span>Youth & Senior Fitness</span><span class="marquee-dot">●</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section section-about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <span class="section-label">About Kiwi</span>
+                    <h2 class="section-title reveal-text">Hello, I am <span class="text-orange">Kiwi</span>.</h2>
+                    <div class="about-image-wrapper">
+                        <div class="about-image">
+                            <img src="assets/images/logo.png" alt="Kiwi - MKK Private Fitness Coach" class="about-img">
+                        </div>
+                        <div class="about-image-badge">
+                            <span class="about-badge-number">20+</span>
+                            <span class="about-badge-text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <p class="about-intro reveal-up">Over the last two decades in fitness coaching, I have learned that being approachable, patient, empathetic, and professional is key to helping clients achieve their goals with honesty and care.</p>
+                    <p class="about-text reveal-up">My holistic approach to fitness combines personalised workouts, smart nutrition plans, and lifestyle coaching to create real, lasting change. With a military and martial arts background, I bring expertise, discipline, resilience, and trust to every session.</p>
+                    <div class="about-features">
+                        <div class="about-feature reveal-up">
+                            <div class="about-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+                            </div>
+                            <div>
+                                <h4>Enhanced DBS Checked</h4>
+                                <p>Complete peace of mind for you and your household.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature reveal-up">
+                            <div class="about-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Fully Insured</h4>
+                                <p>Professional insurance for every session.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature reveal-up">
+                            <div class="about-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div>
+                                <h4>NASM Certified Specialist</h4>
+                                <p>Advanced certifications from globally respected institutions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary reveal-up">
+                        <span>Book Strategy Session</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What I Offer</span>
+                <h2 class="section-title reveal-text">Specialist <span class="text-orange">Expertise</span></h2>
+                <p class="section-desc reveal-up">Recognised qualifications combined with advanced specialist training to deliver results you can trust.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+                    </div>
+                    <h3>Body Transformation</h3>
+                    <p>Structured 8-12 week framework focusing on body recomposition — reducing fat while building lean muscle for visible, lasting change.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Strength & Conditioning</h3>
+                    <p>Progressive resistance training designed to improve power, flexibility, and joint health through intelligent, structured programming.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3>Wellness Coaching</h3>
+                    <p>Beyond workouts — guiding you toward lasting change through nutrition guidance, mental readiness strategies, and lifestyle coaching.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Family Fitness</h3>
+                    <p>Safe, motivating programs for all ages — from youth fitness to senior-specific training for mobility, strength, and independence.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-number">05</div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h3>Flexible Locations</h3>
+                    <p>Sessions at your home, office, outdoors, or local gym across Elmbridge — wherever and whenever suits your lifestyle best.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-number">06</div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/></svg>
+                    </div>
+                    <h3>Weight Management</h3>
+                    <p>Evidence-based strategies for sustainable fat loss, combining intelligent training with simple, realistic nutrition you can maintain.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method / How It Works Section -->
+    <section class="section section-method" id="method">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Method</span>
+                <h2 class="section-title reveal-text">How <span class="text-orange">Transformation</span> Works</h2>
+                <p class="section-desc reveal-up">A structured, proven approach that replaces guesswork with precision.</p>
+            </div>
+            <div class="method-steps">
+                <div class="method-step reveal-up">
+                    <div class="method-step-number">01</div>
+                    <div class="method-step-line"></div>
+                    <div class="method-step-content">
+                        <h3>In-Depth Consultation</h3>
+                        <p>We begin with a thorough assessment of your goals, current health, lifestyle demands, and recovery capacity. This ensures a truly personalised approach tailored specifically to your needs.</p>
+                    </div>
+                </div>
+                <div class="method-step reveal-up">
+                    <div class="method-step-number">02</div>
+                    <div class="method-step-line"></div>
+                    <div class="method-step-content">
+                        <h3>Bespoke Training Plan</h3>
+                        <p>Your training is personally structured around you — combining progressive resistance training, functional movement, and recovery balance. No generic programmes. Every detail designed for your body.</p>
+                    </div>
+                </div>
+                <div class="method-step reveal-up">
+                    <div class="method-step-number">03</div>
+                    <div class="method-step-line"></div>
+                    <div class="method-step-content">
+                        <h3>Nutrition & Lifestyle Guidance</h3>
+                        <p>Simple, sustainable nutrition plans and wellness habits that go beyond the gym. We build consistency, confidence, and momentum — making progress feel natural, not stressful.</p>
+                    </div>
+                </div>
+                <div class="method-step reveal-up">
+                    <div class="method-step-number">04</div>
+                    <div class="method-step-line"></div>
+                    <div class="method-step-content">
+                        <h3>Track, Adjust & Transform</h3>
+                        <p>Progress is monitored regularly with adjustments to keep results moving forward. With 24/7 support, accountability, and dynamic training — plateaus become breakthroughs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results / Why Train Section -->
+    <section class="section section-results" id="results">
+        <div class="container">
+            <div class="results-grid">
+                <div class="results-left">
+                    <span class="section-label">Why Kiwi</span>
+                    <h2 class="section-title reveal-text">The <span class="text-orange">Difference</span></h2>
+                    <p class="results-intro reveal-up">Training with Kiwi offers advantages you simply can't overlook. This isn't just training — it's identity reinforcement.</p>
+                    <div class="results-list">
+                        <div class="result-item reveal-up">
+                            <div class="result-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span>No advance payment, no contract — freedom to choose</span>
+                        </div>
+                        <div class="result-item reveal-up">
+                            <div class="result-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span>Private and discreet — comfort, exclusivity, and privacy</span>
+                        </div>
+                        <div class="result-item reveal-up">
+                            <div class="result-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span>Enhanced DBS Checked — complete peace of mind</span>
+                        </div>
+                        <div class="result-item reveal-up">
+                            <div class="result-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span>Holistic plan — mentally and physically fit</span>
+                        </div>
+                        <div class="result-item reveal-up">
+                            <div class="result-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span>Visible change within weeks, not months</span>
+                        </div>
+                        <div class="result-item reveal-up">
+                            <div class="result-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span>24/7 support, accountability, and check-ins</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="results-right">
+                    <div class="results-cards">
+                        <div class="results-card reveal-up">
+                            <div class="results-card-icon">⚡</div>
+                            <h4>Tailored Plans</h4>
+                            <p>Every detail designed for your body, your schedule, your goals. No generic programmes.</p>
+                        </div>
+                        <div class="results-card reveal-up">
+                            <div class="results-card-icon">🕐</div>
+                            <h4>Flexible Scheduling</h4>
+                            <p>Morning, evening, or weekend. At home, outdoors, or private studio. Your convenience, always.</p>
+                        </div>
+                        <div class="results-card reveal-up">
+                            <div class="results-card-icon">🔥</div>
+                            <h4>Continuous Support</h4>
+                            <p>Consistent motivation, accountability, and guidance — celebrating your successes every step.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Is This For Section -->
+    <section class="section section-audience" id="audience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Who This Is For</span>
+                <h2 class="section-title reveal-text">Built For <span class="text-orange">You</span></h2>
+                <p class="section-desc reveal-up">Whether you're a professional short on time, a parent balancing family life, or someone seeking specialised support — this coaching adapts to your life.</p>
+            </div>
+            <div class="audience-grid">
+                <div class="audience-card reveal-up">
+                    <div class="audience-card-inner">
+                        <div class="audience-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <h3>Busy Professionals</h3>
+                        <p>Time-efficient, structured training that fits around your demanding schedule without compromise.</p>
+                    </div>
+                </div>
+                <div class="audience-card reveal-up">
+                    <div class="audience-card-inner">
+                        <div class="audience-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                        <h3>Business Owners</h3>
+                        <p>Private coaching that respects your position, privacy, and the unique pressures of running a business.</p>
+                    </div>
+                </div>
+                <div class="audience-card reveal-up">
+                    <div class="audience-card-inner">
+                        <div class="audience-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Families</h3>
+                        <p>From children to seniors — safe, motivating programs for every member of your household.</p>
+                    </div>
+                </div>
+                <div class="audience-card reveal-up">
+                    <div class="audience-card-inner">
+                        <div class="audience-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        </div>
+                        <h3>New Mums</h3>
+                        <p>Regain your strength and confidence with flexible, supportive coaching designed around your new routine.</p>
+                    </div>
+                </div>
+                <div class="audience-card reveal-up">
+                    <div class="audience-card-inner">
+                        <div class="audience-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                        </div>
+                        <h3>Brides & Grooms</h3>
+                        <p>Look and feel your absolute best for your special day with a targeted transformation programme.</p>
+                    </div>
+                </div>
+                <div class="audience-card reveal-up">
+                    <div class="audience-card-inner">
+                        <div class="audience-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 2v10l7-3"/></svg>
+                        </div>
+                        <h3>Over 30s</h3>
+                        <p>Intelligent, sustainable training that respects your body's changing recovery needs and energy levels.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Big CTA Section -->
+    <section class="section section-big-cta">
+        <div class="container">
+            <div class="big-cta-inner reveal-up">
+                <h2 class="big-cta-title">Ready to Stop <span class="text-orange">Starting Over</span>?</h2>
+                <p class="big-cta-text">Book your free 30-minute discovery session. Understand your goals. Look at your lifestyle and challenges. Decide if this is the right fit — no pressure, no obligations.</p>
+                <a href="#contact" class="btn btn-primary btn-lg">
+                    <span>Book Your Free Session</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <p class="big-cta-note">Limited availability — Serious clients only in Elmbridge & Surrey</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section-testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Client Stories</span>
+                <h2 class="section-title reveal-text">Real <span class="text-orange">Results</span></h2>
+                <p class="section-desc reveal-up">Discover how clients have transformed their lives through personalised fitness coaching.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"MKK's coaching has improved my strength immensely. The personalised approach and constant support made all the difference in my fitness journey."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">EM</div>
+                        <div>
+                            <h4>Emily Morris</h4>
+                            <span>Elmbridge, Surrey</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"As a busy professional, I needed someone who understood my schedule constraints. Kiwi designed a programme that fits perfectly into my life and the results speak for themselves."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JR</div>
+                        <div>
+                            <h4>James R.</h4>
+                            <span>Weybridge, Surrey</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The holistic approach is what sets Kiwi apart. It's not just about workouts — it's nutrition, mindset, accountability. I've never felt stronger or more confident."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SP</div>
+                        <div>
+                            <h4>Sarah P.</h4>
+                            <span>Cobham, Surrey</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <span class="section-label">Get Started</span>
+                    <h2 class="section-title reveal-text">Book Your <span class="text-orange">Free</span> Session</h2>
+                    <p class="contact-desc reveal-up">Take the first step toward a healthier, stronger, and more confident you. No pressure, no obligations — just a conversation about your goals.</p>
+                    <div class="contact-info reveal-up">
+                        <div class="contact-info-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:07877920057">07877 920 057</a>
+                        </div>
+                        <div class="contact-info-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <a href="mailto:mkkprivatefitnesscoach@gmail.com">mkkprivatefitnesscoach@gmail.com</a>
+                        </div>
+                        <div class="contact-info-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Elmbridge, Spelthorne & Richmond upon Thames, Surrey</span>
+                        </div>
+                    </div>
+                    <div class="contact-social reveal-up">
+                        <a href="https://www.instagram.com/mkkprivatefitnesscoach/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://share.google/q0v7YfMkzeJsyhLkA" target="_blank" rel="noopener" class="social-link" aria-label="Google">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form class="contact-form reveal-up" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="Your first name">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Your last name">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell me about your goals..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="MKK Private Fitness Coach" class="footer-logo">
+                    <p>Your Fitness Partner — Private, Professional, Focused. Serving Elmbridge, Spelthorne & Richmond upon Thames.</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <a href="#about">About</a>
+                        <a href="#services">Services</a>
+                        <a href="#method">Method</a>
+                        <a href="#results">Results</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <a href="#services">Body Transformation</a>
+                        <a href="#services">Strength Training</a>
+                        <a href="#services">Wellness Coaching</a>
+                        <a href="#services">Family Fitness</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Locations</h4>
+                        <a href="#contact">Cobham</a>
+                        <a href="#contact">Esher</a>
+                        <a href="#contact">Weybridge</a>
+                        <a href="#contact">Oxshott</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MKK Private Fitness Coach. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="gsap.min.js"></script>
+    <script src="ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
